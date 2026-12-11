@@ -1,0 +1,174 @@
+/* ==========================================================================
+   LUXURY AUTO — Responsive Styles (320px to 1920px+)
+   ========================================================================== */
+
+@media (min-width: 1680px) {
+  .container {
+    max-width: 1580px;
+  }
+}
+
+@media (max-width: 1280px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .brands-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .filters-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .carousel-track > .car-card {
+    flex: 0 0 calc((100% - 20px) / 2);
+  }
+}
+
+@media (max-width: 1024px) {
+  .main-nav {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .limited-carousel-card {
+    grid-template-columns: 1fr;
+  }
+
+  .limited-media {
+    min-height: 290px;
+  }
+
+  .about-grid,
+  .contact-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .details-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .section-pad {
+    padding: 58px 0;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .brands-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .filters-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .price-slider-wrap {
+    grid-column: span 2;
+  }
+
+  .hero-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-slide-caption {
+    display: none;
+  }
+
+  .limited-thumbs-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .carousel-track > .car-card {
+    flex: 0 0 100%;
+  }
+
+  .promo-banner {
+    padding: 26px 22px;
+  }
+}
+
+@media (max-width: 540px) {
+  .lang-switcher {
+    display: none;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brands-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .filters-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .price-slider-wrap {
+    grid-column: span 1;
+  }
+
+  .limited-thumbs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .limited-specs-row {
+    grid-template-columns: 1fr;
+  }
+
+  .about-features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .compare-floating-bar {
+    border-radius: 18px;
+    padding: 12px 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 375px) {
+  :root {
+    --header-height: 68px;
+  }
+
+  .brand-logo img {
+    height: 36px;
+  }
+
+  .icon-action-btn {
+    width: 35px;
+    height: 35px;
+  }
+
+  .header-actions {
+    gap: 5px;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+}
